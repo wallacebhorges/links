@@ -1,0 +1,16 @@
+content:
+  - name: links
+    label: Links da página
+    type: file
+    path: links.json
+    format: json
+    fields:
+      - name: links
+        label: Botões
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: Título, type: string, required: true }
+          - { name: subtitulo, label: Subtítulo, type: string }
+          - { name: url, label: Endereço (https://...), type: string, required: true }
+          - { name: destaque, label: Botão em destaque (branco), type: boolean }
