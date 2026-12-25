@@ -1,0 +1,22 @@
+{
+  "links": [
+    {
+      "titulo": "Solicite uma análise gratuita",
+      "subtitulo": "Meu WhatsApp · (11) 96020-9242",
+      "url": "https://wa.me/5511960209242?text=Ol%C3%A1%2C%20Wallace!%20Quero%20solicitar%20uma%20an%C3%A1lise%20gratuita.",
+      "destaque": true
+    },
+    {
+      "titulo": "Briefing Identidade Visual",
+      "subtitulo": "Formulário para escudos e identidade",
+      "url": "https://forms.gle/CrBnaJCgY74xsX9w7",
+      "destaque": false
+    },
+    {
+      "titulo": "Social Mídia e Design Jurídico",
+      "subtitulo": "Formulário de briefing",
+      "url": "https://forms.gle/gf7mySspnJtBBFGF6",
+      "destaque": false
+    }
+  ]
+}
